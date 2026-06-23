@@ -1,0 +1,164 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    align-items: center;
+}
+header{
+    width: 100%;
+    height: 82px;
+    background: #000000;
+}
+
+.container{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+
+.timber{
+    width: 56px;
+    height: 46px;
+    margin-top: 18px;
+    margin-left: 56px;
+}
+.drogba{
+    width: 30px;
+    height: 30px;
+    margin-left: 914px;
+}
+.salam{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 400;
+    font-style: Bold;
+    font-size: 15px;
+    width: 76px;
+    height: 20px;
+    color: #FFFFFF;
+    margin-left: 14px;
+
+}
+.banan{
+    display: flex;
+    align-items: center;
+}
+.valekum{
+    width: 10px;
+    height: 10px;
+    margin-right: 35px;
+}
+.igor{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    width: 192px;
+    height: 82px;
+    background: #F1A900;
+    padding-top: 26px;
+    text-align: center;
+    width: 192;
+}
+.umar{
+    max-width: 100%;
+    height: 44px;
+    background: #222222;
+    padding-left: 285px;
+    display: flex;
+    justify-content: space-between;
+    padding-right: 302px;
+
+}
+.karom{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 400;
+    font-style: Bold;
+    font-size: 16px;
+    text-align: center;
+    vertical-align: middle;
+    width: 81px;
+    height: 16px;
+    color: #FFFFFF;
+
+}
+.plenka{
+    display: flex;
+}
+main{
+    background-image: url(./image\ 5\ \(1\).png);
+    background-size: cover;
+    width: 100%;
+    height: 797px;
+}
+.pepsi{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    text-align: center;
+    vertical-align: middle;
+    width: 235px;
+    height: 73px;
+    background: #f1a900;
+    padding-top: 15px;
+}
+.aziz{
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #FFFFFF;
+    width: 235px;
+    height: 73px;
+    background: #000000;
+    padding-top: 20px;
+}
+.ava{
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #FFFFFF;
+    width: 966px;
+    height: 202px;
+    top: 579px;
+    border-radius: 10px;
+    background: #F1A90054;
+    text-align: center;
+    padding-top: 60px;
+    margin-left: 263px;
+    margin-top: 31px;
+}
+.per{
+    display: flex;
+    gap: 82px;
+    padding-top: 349px;
+    margin-left: 453px;
+}
+footer{
+    width: 100%;
+    height: 101px;
+    background: #000000;
+
+}
+.teleg{
+    display: flex;
+    gap: 52px;
+    height: 110px;
+    align-items: center;
+    margin-right: 100px;
+}
+
+
+.wrapper{
+    display: flex;
+    justify-content: space-between;
+}
